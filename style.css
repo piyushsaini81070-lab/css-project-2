@@ -1,0 +1,50 @@
+body
+{
+    background-color: rgb(13, 19, 29);
+     color: white;
+     padding: 0px;
+     margin: 0px;
+}
+div 
+{
+     text-align: center;
+      -webkit-text-fill-color: aqua;
+       padding-top: 20px;
+       padding-bottom: 20px;
+        background-color: rgb(5, 42, 83);
+}
+div p
+{
+    -webkit-text-fill-color: white;
+}
+a
+{
+     text-decoration: none;
+      -webkit-text-fill-color: white;
+        padding: 20px;
+}
+nav
+{
+    text-align: center;
+     background-color: rgb(26, 84, 134);
+     padding: 10px;
+}
+.s1
+{
+     background-color: rgb(5, 42, 83);
+      text-align: center;
+       padding: 20px;
+        margin: 40px;
+         margin-left: 80px;
+          margin-right: 80px;
+}
+h1
+{
+ -webkit-text-fill-color: aqua;    
+}
+.s2
+{
+   background-color: rgb(5, 42, 83);
+      text-align: center;
+       padding: 10px;  
+}
